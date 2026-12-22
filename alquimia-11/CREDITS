@@ -1,0 +1,19 @@
+alquimia_11 — Alquimia Visual · «Noche de Velitas»
+
+Imagen
+  Todo dibujado por código (render.py): miles de puntos de luz sobre negro en una pirámide de desenfoque de cinco niveles
+  (estrellas, pueblo lejano, empedrado, faroles de papel con su vela, el niño, luciérnagas, chispas, bokeh cercano).
+  Sin imágenes externas.
+  Estilo: "Firefly Pointillism" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Cormorant SC y Cormorant Garamond (romana e itálica) — Christian Thalmann (Catharsis Fonts), vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  grillos, chisporroteo de velas, fósforo, soplo de las llamas, roce de ropa, aire de noche (síntesis);
+  campanitas (hand chimes) y glockenspiel: Versilian Community Sample Library (Versilian Studios, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Que cada vela encendida sea un deseo de paz, salud y nuevos comienzos." — Alquimia Visual.

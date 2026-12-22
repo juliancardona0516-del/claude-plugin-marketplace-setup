@@ -1,0 +1,29 @@
+{
+  "SALIDA": "alquimia_19",
+  "GANCHO": "UNA SOLA LÍNEA",
+  "FRASE": "Caminante, | no hay camino, | se hace camino | al andar.",
+  "PALABRA_CLAVE": "andar",
+  "AUTOR": "— Antonio Machado",
+  "METAFORA": "sendero-de-una-linea",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#FFF3DC",
+    "linea": "#FFC861",
+    "acento": "#FFC861"
+  },
+  "tipografia": {
+    "frase_px": 132,
+    "gancho_px": 40,
+    "firma_px": 58
+  }
+}

@@ -1,0 +1,19 @@
+alquimia_19 — Alquimia Visual · «Una sola línea»
+
+Imagen
+  Todo dibujado por código (render.py): la línea de luz con las huellas y la cresta, el cielo con estrellas, la aurora
+  y la niebla, el suelo en perspectiva, las hierbas y el polvo de luz. Sin imágenes externas.
+  Estilo: "One-line Drawing" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Caveat — Impallari Type, vía google/fonts
+  Cinzel — Natanael Gama, vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  trazo de lápiz, viento nocturno, pisadas, centelleos, soplo (síntesis);
+  glockenspiel y hand chimes: Versilian Community Sample Library (Versilian Studios, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Caminante, no hay camino, se hace camino al andar." — Antonio Machado (Proverbios y cantares XXIX, Campos de Castilla, 1912).

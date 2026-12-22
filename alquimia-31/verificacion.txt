@@ -1,0 +1,26 @@
+Verificación ALQUIMIA.md — alquimia_31_poema.mp4   (2026-12-17T04:25Z)
+Formato «poema visual»: la frase entra por partes, una por escena (excepción pedida para este Short).
+
+✓ Vídeo: h264,1080,1920,yuv420p,30/1 · 600 cuadros · 20.000000 s
+  Audio: aac,48000,2,20.000000
+
+✓ Texto: cada cambio cae en el segundo exacto
+  Cuadros decodificados: 600 · primero 0.000000 s · último 19.966667 s
+  ✓ Marcas de tiempo de los cambios de texto: cuadro 0 = 0.000000 s · cuadro 120 = 4.000000 s · cuadro 240 = 8.000000 s · cuadro 360 = 12.000000 s · cuadro 480 = 16.000000 s
+  ✓ Cortes detectados (5 mayores saltos entre cuadros): [120, 240, 360, 480, 564] · esperados [120, 240, 360, 480, 564]
+  ✓ Fundido de 0,3 s medido en el MP4 (opacidad por cuadro; esperado 1/9 … 9/9 desde el cuadro del corte; entre corchetes, la parte anterior, que debe estar entera en el cuadro previo y desaparecer en el del corte):
+    salto medio en el corte: 120: 26.9, 240: 40.4, 360: 29.2, 480: 26.5, 564: 23.5 · mediana del resto: 0.29
+    parte 1 (desde el cuadro 0 = 0.000 s): 0:0.11 1:0.22 2:0.33 3:0.44 4:0.55 5:0.66 6:0.77 7:0.88 8:0.99 9:0.99 10:0.99
+    parte 2 (desde el cuadro 120 = 4.000 s): 118:— 119:— [parte 1 1.00] 120:0.11 [parte 1 0.00] 121:0.22 122:0.33 123:0.44 124:0.55 125:0.66 126:0.77 127:0.88 128:0.99 129:0.99 130:0.99
+    parte 3 (desde el cuadro 240 = 8.000 s): 238:— 239:— [parte 2 1.00] 240:0.11 [parte 2 0.00] 241:0.22 242:0.33 243:0.44 244:0.55 245:0.66 246:0.77 247:0.88 248:0.99 249:0.99 250:0.99
+    parte 4 (desde el cuadro 360 = 12.000 s): 358:— 359:— [parte 3 1.00] 360:0.11 [parte 3 0.00] 361:0.22 362:0.33 363:0.44 364:0.55 365:0.66 366:0.77 367:0.88 368:0.99 369:0.99 370:0.99
+    parte 5 (desde el cuadro 480 = 16.000 s): 478:— 479:— [parte 4 1.00] 480:0.11 [parte 4 0.00] 481:0.22 482:0.33 483:0.44 484:0.55 485:0.66 486:0.77 487:0.88 488:0.99 489:0.99 490:0.99
+
+✓ Reinicio natural (cuadro 599 → cuadro 0). El pedido termina en el nido vacío y empieza con las águilas
+  y la frase entrando, así que los dos cuadros no pueden ser idénticos. El plano final es la misma placa, con la
+  misma cámara, la misma luz y Kitsu en la misma pose:
+  SSIM rama + Kitsu + roca: 0.978654 · SSIM franja del horizonte: 0.987597 · SSIM cuadro completo: 0.930572
+  Render: contraste mínimo del texto 8.14:1 (parte 3: «cuando dudas,»)
+
+✓ Audio solo efectos, sin voz ni música (−14 LUFS se aplica a tu mezcla final): pico real -7.5 dBTP · -23.1 LUFS
+  Mezcla: { "voz": null, "sin_musica": { "lufs": -22.9, "pico_dbtp": -7.0 }, "musica": "no (la añade el autor)", "lufs": -22.9, "pico_dbtp": -7.0, "duracion_s": 20.0}

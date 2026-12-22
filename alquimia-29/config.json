@@ -1,0 +1,14 @@
+{
+  "SALIDA": "alquimia_29",
+  "GANCHO": "SIN TANTAS PALABRAS",
+  "FRASE": "Hacer es | la mejor manera | de decir.",
+  "PALABRA_CLAVE": null,
+  "AUTOR": "— atribuida a José Martí",
+  "METAFORA": "Una semilla cae en la ladera y, sin decir nada, se hace árbol: florece, recibe a los pájaros y vuelve a ser semilla. El hecho dice más que la palabra.",
+  "PROTAGONISTA": "un elemento de la naturaleza: la semilla que se hace árbol (símbolo, sin personas)",
+  "ESTILO": "Woodcut Print (styles/woodcut)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -6},
+  "DURACION_S": 12, "FPS": 30, "ANCHO": 1080, "ALTO": 1920, "LUFS": -14,
+  "colores": {"tinta": "#141210", "papel": "#EFE8D8", "papel_al_sol": "#F4E3C4", "plancha_ocre": "#C98A36"},
+  "tipografia": {"frase_px": 112, "gancho_px": 44, "firma_px": 46}
+}

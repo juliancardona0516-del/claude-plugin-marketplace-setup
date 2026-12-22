@@ -1,0 +1,14 @@
+{
+  "SALIDA": "alquimia_30",
+  "GANCHO": "PARA QUIEN LO NECESITE",
+  "FRASE": "Una casa no se mide | en metros, sino en la luz | que te espera al llegar.",
+  "PALABRA_CLAVE": null,
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "Un sendero nevado entre pinos y niebla lleva a una casa de madera con una sola ventana encendida: la cámara hace el camino de llegada, se detiene ante la luz y vuelve al comienzo.",
+  "PROTAGONISTA": "un lugar: la casa con su única ventana encendida (sin personas; la cámara es quien llega)",
+  "ESTILO": "Scratchboard Long Take (styles/printed-long-take)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -6},
+  "DURACION_S": 12, "FPS": 30, "ANCHO": 1080, "ALTO": 1920, "LUFS": -14,
+  "colores": {"tinta": "#16171b", "papel": "#ede5cd", "amarillo": "#dfa443", "rojo": "#c4332b", "papel_calido": "#f2dcae", "papel_luna": "#dfe1dc"},
+  "tipografia": {"frase_px": 66, "gancho_px": 36, "firma_px": 36}
+}

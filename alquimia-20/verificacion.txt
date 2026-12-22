@@ -1,0 +1,9 @@
+Verificación ALQUIMIA.md — alquimia_20.mp4   (2026-12-14T15:19Z)
+
+✓ Vídeo: h264,1080,1920,yuv420p,30/1 · 360 cuadros · 12.000000 s
+  Audio: aac,48000,2,12.000000
+✓ Loop (cuadro 0 vs cuadro 359 del MP4): SSIM 1.000000 · PSNR inf dB
+  MD5 de los dos cuadros decodificados: idénticos (MD5=33f1858be90f54eecb025d3b32cec6dc)
+  Render (antes de codificar): { "cuadros": 360, "md5_primero": "4b3a690f80740a5aa767a7251ef6eca6", "md5_ultimo": "4b3a690f80740a5aa767a7251ef6eca6", "identicos": true, "contraste_min": 8.1, "contraste_min_en": "frase:examen"}
+✓ Audio solo efectos, sin música (−14 LUFS se aplica a tu mezcla final): pico real -6.5 dBTP · -27.1 LUFS
+  Mezcla: { "voz": null, "sin_musica": { "lufs": -26.9, "pico_dbtp": -6.0 }, "musica": "no (la añade el autor)", "lufs": -26.9, "pico_dbtp": -6.0, "duracion_s": 12.0}

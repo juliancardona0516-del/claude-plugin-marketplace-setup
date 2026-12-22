@@ -1,0 +1,30 @@
+{
+  "SALIDA": "alquimia_20",
+  "GANCHO": "LECCIÓN DE VIDA",
+  "FRASE": "Una vida | sin examen | no merece | ser vivida.",
+  "PALABRA_CLAVE": "examen",
+  "AUTOR": "— atribuida a Sócrates",
+  "METAFORA": "gato-y-charco-de-neon",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "tubo": "#1FF2D9",
+    "acento": "#C65BFF",
+    "tablero": "#0A1626",
+    "pintura": "#F3E6CF"
+  },
+  "tipografia": {
+    "frase_px": 116,
+    "gancho_px": 46,
+    "firma_px": 50
+  }
+}

@@ -1,0 +1,9 @@
+Verificación ALQUIMIA.md — alquimia_01.mp4   (2026-12-04T21:20Z)
+
+✓ Vídeo: h264,1080,1920,yuv420p,30/1 · 360 cuadros · 12.000000 s
+  Audio: aac,48000,2,12.000000
+✓ Loop (cuadro 0 vs cuadro 359 del MP4): SSIM 1.000000 · PSNR inf dB
+  MD5 de los dos cuadros decodificados: idénticos (MD5=39211f0fd22d04b4a6853def904939d7)
+  Render (antes de codificar): { "cuadros": 360, "md5_primero": "5d0df25a20ececdfe9adb2323caa7c37", "md5_ultimo": "5d0df25a20ececdfe9adb2323caa7c37", "identicos": true, "contraste_min": 7.49, "contraste_min_en": "frase:agua"}
+✓ Sonoridad (voz + efectos): -14.1 LUFS integrados · pico real -1.2 dBTP
+  Mezcla: { "musica": "no (la añade el autor)", "voz": "../voz/frase_01.mp3", "voz_inicio_s": 0.4, "voz_fin_s": 5.428, "voz_lufs": -26.6, "lufs": -14.0, "pico_dbtp": -1.2, "duracion_s": 12.0}

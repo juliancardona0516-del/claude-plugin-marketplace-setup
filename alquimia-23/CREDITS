@@ -1,0 +1,20 @@
+alquimia_23 — Alquimia Visual · «Paso a paso»
+
+Imagen
+  Todo pintado por código (render.py): las tres lancetas de vidrio con sus plomos y su grisalla (invierno, deshielo,
+  primavera), la cenefa de rubí, la filacteria de vidrio blanco, las golondrinas, el muro, el dintel, el alféizar, el
+  suelo de losas con la luz de color proyectada, los haces de sol y el polvo. Sin imágenes externas.
+  Estilo: "Stained Glass" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Cinzel — Natanael Gama, vía google/fonts
+  Cormorant Garamond — Christian Thalmann (Catharsis Fonts), vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  aire de la nave, viento, vidrio golpeado, aleteo (síntesis);
+  hand chimes: Versilian Community Sample Library (Versilian Studios, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Una golondrina no hace verano, ni un solo día hace a alguien feliz." — Aristóteles (Ética a Nicómaco, I, 7).

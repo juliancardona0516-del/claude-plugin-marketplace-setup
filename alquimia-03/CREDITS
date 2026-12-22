@@ -1,0 +1,16 @@
+alquimia_03 — Alquimia Visual
+
+Imagen
+  Todo grabado por código (render.py): papel verjurado, huella de plancha, rayado a buril y punteado procedurales. Sin imágenes externas.
+  Estilo: "Copperplate Engraving" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-BodoniModa.txt)
+  Bodoni Moda (romana e itálica) — Owen Earl (indestructible type*), vía google/fonts
+
+Sonido
+  Efectos sintetizados por código (efectos.py) con core/audio (sfx.py, sampler.py: sala) de Lemo-Opuscar: arena, buril sobre cobre, viruta, crujido, aire y golpe de madera.
+  Sin música (la añade el autor en edición).
+  Voz: grabación del autor del canal (voz/frase_03.mp3), sin TTS.
+
+Texto
+  "Tienes poder sobre tu mente, no sobre lo que pasa afuera." — atribuida a Marco Aurelio (paráfrasis popular de las Meditaciones; dominio público).

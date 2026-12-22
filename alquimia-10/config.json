@@ -1,0 +1,29 @@
+{
+  "SALIDA": "alquimia_10",
+  "GANCHO": "LO QUE NADIE TE DICE",
+  "FRASE": "Lo que callas | con calma, | lo vuelves | fuerza.",
+  "PALABRA_CLAVE": "fuerza",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "roca-frente-al-mar",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#FFF0D6",
+    "acento": "#FFC877",
+    "figura": "#090307"
+  },
+  "tipografia": {
+    "frase_px": 108,
+    "gancho_px": 46,
+    "firma_px": 46
+  }
+}

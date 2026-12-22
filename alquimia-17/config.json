@@ -1,0 +1,28 @@
+{
+  "SALIDA": "alquimia_17",
+  "GANCHO": "PARA QUIEN LO NECESITE",
+  "FRASE": "Aprovecha el día: | confía lo menos | posible en | el mañana.",
+  "PALABRA_CLAVE": "día",
+  "AUTOR": "— atribuida a Horacio",
+  "METAFORA": "girasoles-al-amanecer",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#FBEBD2",
+    "acento": "#FFC25C"
+  },
+  "tipografia": {
+    "frase_px": 100,
+    "gancho_px": 40,
+    "firma_px": 44
+  }
+}

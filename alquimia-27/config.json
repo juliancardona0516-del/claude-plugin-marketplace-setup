@@ -1,0 +1,37 @@
+{
+  "SALIDA": "alquimia_27",
+  "GANCHO": "NOCHEBUENA",
+  "FRASE": "Esta noche no importa | lo que hay en la mesa, | sino quién | se sienta a ella.",
+  "PALABRA_CLAVE": "quién",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "una mesa servida tras una ventana, en un pueblo de montaña en Nochebuena: las sillas vacías se llenan, una a una, de luz cálida",
+  "PROTAGONISTA": "un lugar y un objeto: la ventana grande y la mesa con seis sillas (§9); quien se sienta es solo luz",
+  "ESTILO": "Watercolor Brush (styles/watercolor)",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#fff3e0",
+    "clave": "#ffcf6e",
+    "halo": "#1b1530",
+    "papel": "#f3eadb",
+    "noche": "#232b5c",
+    "luz_calida": "#ffc867",
+    "acento": "#c8302a"
+  },
+  "tipografia": {
+    "frase": "Caveat (OFL)",
+    "gancho": "Cormorant Garamond (OFL), versalitas espaciadas",
+    "frase_px": 104,
+    "gancho_px": 50,
+    "firma_px": 62
+  }
+}

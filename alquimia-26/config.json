@@ -1,0 +1,29 @@
+{
+  "SALIDA": "alquimia_26",
+  "GANCHO": "MENSAJE DEL SISTEMA",
+  "FRASE": "Mal plan es el que | no se puede | cambiar.",
+  "PALABRA_CLAVE": "cambiar",
+  "AUTOR": "— atribuida a Publilio Siro",
+  "METAFORA": "robot-ascii-recalcula-su-ruta-en-un-monitor-crt-junto-a-la-lluvia",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "fosforo": "P1 verde",
+  "colores": {
+    "segundo_color": "ámbar: la ruta nueva y la palabra clave, una sola vez por ciclo"
+  },
+  "tipografia": {
+    "fuente": "VT323",
+    "frase_px": 112,
+    "gancho_px": 46,
+    "firma_px": 46
+  }
+}

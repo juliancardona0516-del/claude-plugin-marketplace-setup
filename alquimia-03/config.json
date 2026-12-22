@@ -1,0 +1,32 @@
+{
+  "SALIDA": "alquimia_03",
+  "GANCHO": "MARCO AURELIO ESCRIBIÓ",
+  "FRASE": "Tienes poder sobre | tu mente, no sobre | lo que pasa afuera.",
+  "PALABRA_CLAVE": null,
+  "AUTOR": "— atribuida a Marco Aurelio",
+  "ROTULO": null,
+  "METAFORA": "reloj-de-arena",
+  "audio": {
+    "voz": "../voz/frase_03.mp3",
+    "voz_inicio_s": 0.4,
+    "musica": "ninguna (la añade el autor)",
+    "musica_bajo_voz_db": 10,
+    "efectos": true,
+    "efectos_bajo_voz_db": 12,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "tinta": "#1C1510",
+    "papel": "#F1E8D2"
+  },
+  "tipografia": {
+    "frase_px": 88,
+    "gancho_px": 40,
+    "firma_px": 46
+  }
+}

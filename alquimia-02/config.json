@@ -1,0 +1,46 @@
+{
+  "SALIDA": "alquimia_02",
+  "GANCHO": "UN SABIO DIJO",
+  "FRASE": "No es que tengamos | poco tiempo, | es que perdemos | mucho.",
+  "PALABRA_CLAVE": "tiempo",
+  "AUTOR": "— atribuida a Séneca",
+  "METAFORA": "capital-de-oro",
+  "audio": {
+    "voz": "../voz/frase_02.mp3",
+    "voz_inicio_s": 0.4,
+    "musica": "arpa-organo",
+    "musica_bajo_voz_db": 10,
+    "efectos": true,
+    "efectos_bajo_voz_db": 12,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "tinta": "#2A1A10",
+    "albayalde": "#F4EEDC",
+    "bermellon": "#C8321F",
+    "bermellon_osc": "#8E2014",
+    "verdete": "#3F8F7A",
+    "verdete_osc": "#2A6556",
+    "rosa": "#D97A8A",
+    "rosa_osc": "#A8556A",
+    "ultramar": "#22379A",
+    "ultramar_osc": "#121D5C",
+    "lapis": "#0C1236",
+    "vitela": "#EFE2C4",
+    "vitela_osc": "#D9C59C",
+    "oro_osc": "#6E4F1C",
+    "oro_luz": "#F6D27A",
+    "bol": "#8E3A22"
+  },
+  "tipografia": {
+    "frase_px": 92,
+    "gancho_px": 56,
+    "firma_px": 46
+  },
+  "CAPITAL": "N"
+}

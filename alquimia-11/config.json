@@ -1,0 +1,28 @@
+{
+  "SALIDA": "alquimia_11",
+  "GANCHO": "NOCHE DE VELITAS",
+  "FRASE": "Que cada vela | encendida sea un deseo | de paz, salud y | nuevos comienzos.",
+  "PALABRA_CLAVE": "paz",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "farol-de-luciernagas",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#FFF1D6",
+    "acento": "#FFC46E"
+  },
+  "tipografia": {
+    "frase_px": 90,
+    "gancho_px": 50,
+    "firma_px": 46
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "SALIDA": "alquimia_12",
+  "GANCHO": "NAVIDAD EN CASA",
+  "FRASE": "Que esta Navidad la casa | se llene menos de cosas | y más de abrazos.",
+  "PALABRA_CLAVE": "abrazos",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "barrio-navidad",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#F6EBD3",
+    "acento": "#FFC86B",
+    "tinta": "#1A1020"
+  },
+  "tipografia": {
+    "frase_px": 84,
+    "gancho_px": 44,
+    "firma_px": 48
+  }
+}

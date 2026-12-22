@@ -1,0 +1,30 @@
+{
+  "SALIDA": "alquimia_25",
+  "GANCHO": "MIRA HACIA ARRIBA",
+  "FRASE": "Si lloras porque | se fue el sol, | también te pierdes | las estrellas.",
+  "PALABRA_CLAVE": "estrellas",
+  "AUTOR": "— Rabindranath Tagore",
+  "METAFORA": "perro-en-la-colina-mira-las-estrellas",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#FFF0D6",
+    "acento": "#F7BC72",
+    "acento_noche": "#FFD06A",
+    "figura": "#090307"
+  },
+  "tipografia": {
+    "frase_px": 108,
+    "gancho_px": 46,
+    "firma_px": 46
+  }
+}

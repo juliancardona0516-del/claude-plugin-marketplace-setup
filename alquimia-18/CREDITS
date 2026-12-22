@@ -1,0 +1,19 @@
+alquimia_18 — Alquimia Visual · «Una vieja historia»
+
+Imagen
+  Todo dibujado por código (render.py): piezas de cuero calado, teñidas, articuladas y movidas por varillas,
+  iluminadas por detrás a través de una tela (cielo, cerros, el camino con casa, molinos, montañas y ciudad, el suelo,
+  el viajero con su libro, pájaros de papel, matas y poste del primer plano, polvo en la luz).
+  Sin imágenes externas.
+  Estilo: "Shadow Puppetry" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Cormorant Garamond y Cormorant SC — Christian Thalmann (Catharsis Fonts), vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala):
+  lámpara de aceite, chisporroteos, varillas de madera, cuero que cruje, papel, páginas y aleteos (síntesis).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "El que lee mucho y anda mucho, ve mucho y sabe mucho." — Miguel de Cervantes (Don Quijote de la Mancha, II, cap. 25).

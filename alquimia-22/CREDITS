@@ -1,0 +1,20 @@
+alquimia_22 — Alquimia Visual · «Leonardo escribió»
+
+Imagen
+  Todo pintado por código (render.py): el cielo de ultramar con estrellas de oro, la luna y las nubes, la pared y la
+  ventana, la máquina voladora, la filacteria, la mesa, el engranaje y el piñón de oro con su óxido, la vela, las
+  palomas y el polvo de oro. Sin imágenes externas.
+  Estilo: "Gilded Illumination" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Uncial Antiqua — Astigmatic (AOETI), vía google/fonts
+  IM FELL English — Igino Marini, vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  vela, engranaje, óxido, cuerda, madera, tela, aleteo, pluma (síntesis);
+  glockenspiel y hand chimes: Versilian Community Sample Library (Versilian Studios, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "El hierro se oxida si no se usa; así también el ingenio se pierde sin ejercicio." — atribuida a Leonardo da Vinci.

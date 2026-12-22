@@ -1,0 +1,18 @@
+alquimia_02 — Alquimia Visual
+
+Imagen
+  Todo pintado por código (render.py): pigmentos, pan de oro, vitela y ultramar procedurales. Sin imágenes externas.
+  Estilo: "Gilded Illumination" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Uncial Antiqua — Astigmatic (AOETI), vía google/fonts
+  IM Fell English (roman e italic) — Igino Marini, vía google/fonts
+
+Sonido
+  Arpa, campanas de mano y campanas tubulares: VCSL (Versilian Community Sample Library), CC0 1.0
+  Órgano suave: VS Chamber Orchestra Community Edition (Versilian Studios / Sam Gossner; órgano de Ivy Audio / Simon Dalzell), CC0 1.0
+  Muestreador, sala y chispa: core/audio (sampler.py, sfx.py) de Lemo-Opuscar.
+  Voz: grabación del autor del canal (voz/frase_02.mp3), sin TTS.
+
+Texto
+  "No es que tengamos poco tiempo, es que perdemos mucho." — atribuida a Séneca (De brevitate vitae, paráfrasis; dominio público).

@@ -1,0 +1,38 @@
+{
+  "SALIDA": "alquimia_28",
+  "GANCHO": "FELIZ NAVIDAD",
+  "FRASE": "Honraré la Navidad | en mi corazón | y procuraré guardarla | todo el año.",
+  "PALABRA_CLAVE": "corazón",
+  "AUTOR": "— Charles Dickens",
+  "METAFORA": "una calle nevada de Londres antiguo en Nochebuena: una ventana se abre de par en par y su luz cálida se derrama sobre la nieve; al cerrar el ciclo vuelve a quedar entreabierta, con la luz guardada dentro",
+  "PROTAGONISTA": "una persona en silueta a contraluz (la frase es una decisión humana: honrar y guardar), con el petirrojo y las campanas como símbolos (§9)",
+  "ESTILO": "Impasto Oil Painting (styles/impasto)",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#f6eee0",
+    "texto_calido": "#ffe6c0",
+    "clave": "#ffc966",
+    "gancho": "#ead8b4",
+    "halo": "#0c0f26",
+    "noche": "#141b3c",
+    "luz_calida": "#ffb860",
+    "acento": "#e2582c"
+  },
+  "tipografia": {
+    "frase": "Cormorant Garamond (OFL), seminegrita",
+    "gancho": "Cormorant Garamond (OFL), versalitas espaciadas",
+    "frase_px": 98,
+    "gancho_px": 50,
+    "firma_px": 56
+  }
+}

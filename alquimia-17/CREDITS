@@ -1,0 +1,19 @@
+alquimia_17 — Alquimia Visual · «Para quien lo necesite»
+
+Imagen
+  Todo pintado por código (render.py): pinceladas de espátula con relieve e iluminación rasante, en capas
+  (cielo, sol, nubes, pájaros, cerros, campo de girasoles, la silueta, girasoles del primer plano, polen).
+  Sin imágenes externas.
+  Estilo: "Impasto · Palette Knife" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Playfair Display y Playfair Display SC — Claus Eggers Sørensen, vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  viento y roce de hojas, pájaros del amanecer, espátula sobre lienzo (síntesis);
+  glockenspiel: Versilian Community Sample Library (Versilian Studios, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Aprovecha el día: confía lo menos posible en el mañana." — atribuida a Horacio (Odas I, 11: carpe diem, quam minimum credula postero).

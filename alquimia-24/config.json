@@ -1,0 +1,34 @@
+{
+  "SALIDA": "alquimia_24",
+  "GANCHO": "ELLA LO ESCRIBIÓ",
+  "FRASE": "Más contento me causa poner | riquezas en mi entendimiento | que mi entendimiento | en las riquezas.",
+  "PALABRA_CLAVE": "entendimiento",
+  "AUTOR": "— Sor Juana Inés de la Cruz",
+  "METAFORA": "letras-que-suben-a-constelacion-y-monedas-de-polvo",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -7
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "pizarra": "#13241c",
+    "tiza": "#ecebe2",
+    "acento": "#f8e08c",
+    "palida": "#b4cfe2",
+    "madera": "#6b4526",
+    "pared": "#d9d2c0",
+    "zocalo": "#4d6b5a"
+  },
+  "tipografia": {
+    "frase_px": 76,
+    "ancho_x": 0.88,
+    "gancho_px": 54,
+    "firma_px": 56
+  }
+}

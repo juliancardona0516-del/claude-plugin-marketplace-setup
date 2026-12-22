@@ -1,0 +1,46 @@
+{
+  "SALIDA": "alquimia_31_poema",
+  "FORMATO": "poema visual: la frase entra por partes, una por escena (excepción pedida a ALQUIMIA.md §4)",
+  "GANCHO": null,
+  "FRASE": "Un padre no te carga para siempre… | …te sostiene cuando caes, | te espera cuando dudas, | y un día te suelta… | …porque te enseñó a volar solo.",
+  "SEGMENTOS": [
+    {"desde_s": 0,  "texto": "Un padre no te carga|para siempre…"},
+    {"desde_s": 4,  "texto": "…te sostiene|cuando caes,"},
+    {"desde_s": 8,  "texto": "te espera|cuando dudas,"},
+    {"desde_s": 12, "texto": "y un día|te suelta…"},
+    {"desde_s": 16, "texto": "…porque te enseñó|a volar solo."}
+  ],
+  "FUNDIDO_S": 0.3,
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "águila-y-aguilucho: sostener, esperar, soltar",
+  "PROTAGONISTA": "animal: un águila real y su aguilucho (§9)",
+  "KITSU": "Mira desde una rama cercana en cada escena, con la llama de la cola encendida; ladea la cabeza en la escena 3 y agita la cola soltando chispas en la 5.",
+  "ESTILO": "Impasto Oil Painting (styles/impasto)",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -7
+  },
+  "DURACION_S": 20,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#fff1dc",
+    "cielo_alto": "#3b2a55",
+    "cielo_bajo": "#f08a3c",
+    "roca": "#5a4038",
+    "aguila": "#4a3020",
+    "nuca": "#c8923e",
+    "plumon": "#ece4d6",
+    "kitsu": "#ee7a22",
+    "llama": "#ffc94a"
+  },
+  "tipografia": {
+    "familia": "Caveat (OFL)",
+    "frase_px": 112,
+    "firma_px": 60
+  }
+}

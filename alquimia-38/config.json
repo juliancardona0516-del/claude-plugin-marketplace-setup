@@ -1,0 +1,47 @@
+{
+  "SALIDA": "alquimia_38_abuela",
+  "FORMATO": "poema visual: la frase entra por partes, una por escena (excepción pedida a ALQUIMIA.md §3)",
+  "GANCHO": null,
+  "FRASE": "Los que amamos no se van del todo… | …la memoria los guarda jóvenes, riendo bajo el mismo árbol. | Lo único que se apaga es el ruido; el amor se queda en silencio.",
+  "SEGMENTOS": [
+    {"desde_s": 0,  "hasta_s": 11, "texto": "Los que amamos|no se van|del todo…"},
+    {"desde_s": 14, "hasta_s": 21, "texto": "…la memoria|los guarda jóvenes,|riendo bajo|el mismo árbol."},
+    {"desde_s": 21, "hasta_s": 28, "texto": "Lo único que se apaga|es el ruido;|el amor se queda|en silencio."}
+  ],
+  "FIRMA_DESDE_S": 24,
+  "FUNDIDO_S": 0.4,
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "la abuela en la mecedora, el mango del patio y un peluche que pasa de una generación a otra",
+  "PROTAGONISTA": "persona: una abuela y sus nietos; en el recuerdo, ella joven con su hija (§9)",
+  "KITSU": "Es un peluche: gastado y remendado en manos de los nietos, nuevo y brillante en el recuerdo; en la escena 5 la punta de su cola brilla apenas, una sola vez.",
+  "ESTILO": "Watercolor Brush (styles/watercolor)",
+  "ESCENAS_S": [0, 6, 11, 14, 21, 28],
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -7,
+    "silencio_desde_s": 21
+  },
+  "DURACION_S": 28,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#fff3e0",
+    "papel": "#f3eadb",
+    "sombra": "#4a3a5c",
+    "luz": "#f6c66a",
+    "madera": "#6b4029",
+    "mango": "#3f5a2c",
+    "sepia": "#8a5a32",
+    "kitsu": "#ee7a22",
+    "llama": "#ffc94a"
+  },
+  "tipografia": {
+    "familia": "Caveat (OFL)",
+    "frase_px": 104,
+    "firma_px": 66
+  }
+}

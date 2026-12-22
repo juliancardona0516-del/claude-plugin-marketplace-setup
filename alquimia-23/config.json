@@ -1,0 +1,36 @@
+{
+  "SALIDA": "alquimia_23",
+  "GANCHO": "PASO A PASO",
+  "FRASE": "Una golondrina | no hace verano, | ni un solo día | hace a alguien feliz.",
+  "PALABRA_CLAVE": "golondrina",
+  "AUTOR": "— Aristóteles",
+  "METAFORA": "golondrina-de-vidrio-y-bandada",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -7
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "cobalto": "#1d3fa8",
+    "rubi": "#b3122b",
+    "oro": "#e0a526",
+    "verde": "#2f8a3e",
+    "murrey": "#5a1f4a",
+    "blanco": "#dfe9d6",
+    "grisalla": "#2b160c",
+    "clave": "#5e0f1c",
+    "piedra": "#8c8478",
+    "plomo": "#1a1a1e"
+  },
+  "tipografia": {
+    "frase_px": 96,
+    "gancho_px": 44,
+    "firma_px": 50
+  }
+}

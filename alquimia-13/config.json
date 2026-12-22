@@ -1,0 +1,30 @@
+{
+  "SALIDA": "alquimia_13",
+  "GANCHO": "ESTA NAVIDAD",
+  "FRASE": "El mejor regalo no cabe | en una caja: es el tiempo | que compartes.",
+  "PALABRA_CLAVE": "tiempo",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "pueblo-de-papel",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "texto": "#F3E6CC",
+    "acento": "#FFC070",
+    "regalo": "#B8302A",
+    "tinta": "#0A0F24"
+  },
+  "tipografia": {
+    "frase_px": 84,
+    "gancho_px": 52,
+    "firma_px": 48
+  }
+}

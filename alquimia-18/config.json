@@ -1,0 +1,28 @@
+{
+  "SALIDA": "alquimia_18",
+  "GANCHO": "UNA VIEJA HISTORIA",
+  "FRASE": "El que lee mucho | y anda mucho, | ve mucho | y sabe mucho.",
+  "PALABRA_CLAVE": "lee",
+  "AUTOR": "— Miguel de Cervantes",
+  "METAFORA": "viajero-de-sombras",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "placa": "#1A0F0A",
+    "acento": "#FFB64A"
+  },
+  "tipografia": {
+    "frase_px": 92,
+    "gancho_px": 46,
+    "firma_px": 44
+  }
+}

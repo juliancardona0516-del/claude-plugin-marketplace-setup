@@ -1,0 +1,19 @@
+alquimia_10 — Alquimia Visual · «Lo que nadie te dice»
+
+Imagen
+  Todo dibujado por código (render.py): cielo, sol, nubes, mar con oleaje y destellos, ola que rompe, gotas a contraluz,
+  bruma, rayos de luz, siluetas y reflejos. Sin imágenes externas.
+  Estilo: "Silhouette Rhythm" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo;
+  el sombreador de cielo y mar del estilo (demo/sky.js) se portó a numpy.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Anton — Vernon Adams, vía google/fonts
+  Barlow Condensed — Jeremy Tribby, vía google/fonts
+
+Sonido
+  Efectos sintetizados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala):
+  olas suaves, ola que se acerca, golpe de agua contra la roca, espuma, gotas que caen al agua, viento.
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Lo que callas con calma, lo vuelves fuerza." — Alquimia Visual.

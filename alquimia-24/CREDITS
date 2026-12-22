@@ -1,0 +1,21 @@
+alquimia_24 — Alquimia Visual · «Ella lo escribió»
+
+Imagen
+  Todo dibujado por código (render.py): la pizarra con su grano, el marco, la bandeja con tizas y la pared; la celda
+  en tiza (mesa, libros, vela, ventana con luna y nubes, papel, tintero, pluma, monedas), las palabras que suben, las
+  estrellas y la constelación, el polvo y el borrador. Sin imágenes externas.
+  Estilo: "Chalkboard" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-EMS.txt)
+  EMS Delight y EMS Allure — fuentes de una sola línea de Evil Mad Scientist Laboratories (Windell H. Oskay,
+  Sheldon B. Michaels), vía gitlab.com/oskay/svg-fonts. Las tildes y la raya se dibujan como trazos propios.
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  tiza, pluma, fieltro, granitos, aire, vela (síntesis);
+  glockenspiel: Versilian Community Sample Library (Versilian Studios, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Más contento me causa poner riquezas en mi entendimiento que mi entendimiento en las riquezas."
+  — Sor Juana Inés de la Cruz.

@@ -1,0 +1,7 @@
+Alquimia Visual — Short 29
+Frase: «Hacer es la mejor manera de decir.» — atribuida a José Martí.
+Estilo: Woodcut Print (lemo-opuscar, styles/woodcut): gramática de cortes, impresión y paleta; todo el código de
+este Short (motor de grabado en Python, escena, sonido) es propio y se dibuja y sintetiza en código.
+Fuentes: IM Fell English, IM Fell English Italic e IM Fell English SC — Igino Marini (The Fell Types), SIL Open Font
+License 1.1 (fonts/OFL-IMFell.txt). Se bajan con fonts.sh de google/fonts.
+Sonido: sintetizado en código (sin voz, sin música, sin muestras grabadas). La música la añade el autor en edición.

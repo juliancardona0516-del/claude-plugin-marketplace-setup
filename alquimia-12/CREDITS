@@ -1,0 +1,18 @@
+alquimia_12 — Alquimia Visual · «Navidad en casa»
+
+Imagen
+  Todo dibujado por código (render.py): diorama de píxeles por capas, luz de faroles y ventana, niebla, tilt-shift, bloom. Sin imágenes externas.
+  Estilo: "2.5D Pixel Art" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo. Sin relación con ningún juego ni marca.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Cinzel — Natanael Gama, vía google/fonts
+  Cormorant Garamond (romana e itálica) — Christian Thalmann (Catharsis Fonts), vía google/fonts
+
+Sonido
+  Efectos sintetizados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py, sampler.py: sala):
+  grillos, aire de la noche, zumbido y chisporroteo del farol, silla, tela, choque de vasos y risas lejanas
+  (las risas son síntesis de sílabas «ja» con formantes, no voz grabada ni TTS).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Que esta Navidad la casa se llene menos de cosas y más de abrazos." — Alquimia Visual.

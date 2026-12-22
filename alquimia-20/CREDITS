@@ -1,0 +1,19 @@
+alquimia_20 — Alquimia Visual · «Lección de vida»
+
+Imagen
+  Todo dibujado por código (render.py): los tubos de neón, la fachada de ladrillo mojado, el cierre y la tienda,
+  el callejón, el letrero del ojo, la calle y el charco con sus reflejos y ondas, el gato, la lluvia y la niebla.
+  Sin imágenes externas.
+  Estilo: "Neon Tubes" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Quicksand — Andrew Paglinawan, vía google/fonts
+  Barlow Condensed — Jeremy Tribby, vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala):
+  zumbido de neón, chasquidos, relés, lluvia, gotas (síntesis). Sin muestras grabadas.
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "Una vida sin examen no merece ser vivida." — atribuida a Sócrates (Platón, Apología 38a).

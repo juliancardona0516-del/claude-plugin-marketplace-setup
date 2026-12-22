@@ -1,0 +1,16 @@
+alquimia_01 — Alquimia Visual
+
+Imagen
+  Todo dibujado por código (render.py): papel de arroz procedural, tinta, montañas, gota y niebla. Sin imágenes externas.
+  Estilo: "Chinese Ink Wash" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL.txt)
+  Cormorant Garamond Italic (variable) — Christian Thalmann (Catharsis Fonts), vía google/fonts
+  Cormorant SC SemiBold — Christian Thalmann (Catharsis Fonts), vía google/fonts
+
+Sonido
+  Solo efectos (sin música), sintetizados en efectos.py con utilidades de core/audio/sfx.py de Lemo-Opuscar. Sin muestras externas.
+  Voz: grabación del autor del canal (voz/frase_01.mp3), sin TTS.
+
+Texto
+  "El agua es blanda, y aun así vence a la piedra." — atribuida a Lao Tse (Tao Te Ching, paráfrasis; dominio público).

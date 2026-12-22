@@ -1,0 +1,31 @@
+{
+  "SALIDA": "alquimia_01",
+  "GANCHO": "EL MAESTRO DIJO",
+  "FRASE": "El agua es blanda, | y aun así vence | a la piedra.",
+  "PALABRA_CLAVE": "agua",
+  "AUTOR": "— atribuida a Lao Tse",
+  "METAFORA": "gota-montana",
+  "audio": {
+    "voz": "../voz/frase_01.mp3",
+    "voz_inicio_s": 0.4,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_bajo_voz_db": 12,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "papel": "#F2ECDE",
+    "tinta": "#1C1916",
+    "bermellon": "#7E1F18"
+  },
+  "tipografia": {
+    "frase_px": 110,
+    "gancho_px": 58,
+    "firma_px": 48
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "SALIDA": "alquimia_22",
+  "GANCHO": "LEONARDO ESCRIBIÓ",
+  "FRASE": "El hierro se oxida | si no se usa; | así también el ingenio | se pierde sin ejercicio.",
+  "PALABRA_CLAVE": "ingenio",
+  "AUTOR": "— atribuida a Leonardo da Vinci",
+  "METAFORA": "engranaje-oxidado-y-maquina-voladora",
+  "audio": {
+    "voz": null,
+    "musica": "ninguna (la añade el autor)",
+    "efectos": true,
+    "efectos_pico_dbtp": -6
+  },
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {
+    "ultramar": "#22379a",
+    "bermellon": "#c8321f",
+    "verdigris": "#3f8f7a",
+    "rosa": "#d97a8a",
+    "tinta": "#2a1a10",
+    "oro": "#c99a3e",
+    "vitela": "#efe2c4",
+    "clave": "#66170f"
+  },
+  "tipografia": {
+    "frase_px": 88,
+    "gancho_px": 44,
+    "firma_px": 46
+  }
+}

@@ -1,0 +1,20 @@
+alquimia_13 — Alquimia Visual · «Esta Navidad»
+
+Imagen
+  Todo dibujado por código (render.py): caja de luz de papel recortado en capas (cielo, lomas, dos pueblos, banca,
+  primer plano), retroiluminación con translucidez y grano de fibra, sombras entre capas, copos de papel, bloom.
+  Sin imágenes externas.
+  Estilo: "Paper-cut Lightbox" de la librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), usado como guía de estilo.
+
+Tipografía (SIL Open Font License 1.1, fonts/OFL-*.txt)
+  Cormorant SC y Cormorant Garamond (romana e itálica) — Christian Thalmann (Catharsis Fonts), vía google/fonts
+
+Sonido
+  Efectos generados por código (efectos.py) con core/audio de Lemo-Opuscar (sfx.py; sampler.py: sala y muestras):
+  papel que cruje y se desliza, roce de las capas, viento de nieve (síntesis);
+  campanitas (hand chimes) y glockenspiel: Versilian Community Sample Library (Versilian Studios, CC0 1.0);
+  cascabeles de trineo: VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner, CC0 1.0).
+  Sin voz. Sin música (la añade el autor en edición).
+
+Texto
+  "El mejor regalo no cabe en una caja: es el tiempo que compartes." — Alquimia Visual.
