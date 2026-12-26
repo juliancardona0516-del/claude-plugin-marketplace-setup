@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_15",
+  "GANCHO": "PARA ESTE AÑO NUEVO",
+  "FRASE": "Un año nuevo | no cambia tu vida; | lo que haces | cada día, sí.",
+  "PALABRA_CLAVE": "cada día",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "un zorro rojo deja las primeras huellas en la nieve limpia del primer amanecer del año",
+  "PROTAGONISTA": "animal: un zorro rojo (el único rojo)",
+  "ESTILO": "Scratchboard Long Take (styles/printed-long-take)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#f1e8d0", "acento": "#ecb658", "halo": "#16171b"},
+  "tipografia": {"frase_px": 88, "gancho_px": 42, "firma_px": 42}
+}

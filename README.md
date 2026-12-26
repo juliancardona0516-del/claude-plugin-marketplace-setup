@@ -12,6 +12,7 @@ completo en código Python. Las reglas comunes a todos están en [ALQUIMIA.md](A
 | [11](alquimia-11/) | Firefly Pointillism | Que cada vela encendida sea un deseo de paz, salud y nuevos comienzos. | Alquimia Visual |
 | [12](alquimia-12/) | 2.5D Pixel Art | Que esta Navidad la casa se llene menos de cosas y más de abrazos. | Alquimia Visual |
 | [13](alquimia-13/) | Paper-cut Lightbox | El mejor regalo no cabe en una caja: es el tiempo que compartes. | Alquimia Visual |
+| [15](alquimia-15/) | Scratchboard Long Take | Un año nuevo no cambia tu vida; lo que haces cada día, sí. | Alquimia Visual |
 | [17](alquimia-17/) | Impasto | Aprovecha el día: confía lo menos posible en el mañana. | atribuida a Horacio |
 | [18](alquimia-18/) | Shadow Puppetry | El que lee mucho y anda mucho, ve mucho y sabe mucho. | Miguel de Cervantes |
 | [19](alquimia-19/) | One-line Drawing | Caminante, no hay camino, se hace camino al andar. | Antonio Machado |
