@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_14",
+  "GANCHO": "CIERRA EL AÑO ASÍ",
+  "FRASE": "No cierres el año | contando lo que | perdiste, sino lo | que aprendiste.",
+  "PALABRA_CLAVE": "aprendiste",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "un árbol suelta sus hojas; cada una se vuelve una estrella y en la rama queda una yema",
+  "PROTAGONISTA": "naturaleza: un árbol solo en una colina",
+  "ESTILO": "Silhouette Rhythm (styles/silhouette-rhythm)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#fff1d6", "acento": "#ffd07c", "halo": "#1c0628"},
+  "tipografia": {"frase_px": 112, "gancho_px": 54, "firma_px": 50}
+}
