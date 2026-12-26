@@ -31,6 +31,7 @@ completo en código Python. Las reglas comunes a todos están en [ALQUIMIA.md](A
 | [31](alquimia-31/) | Impasto Oil Painting | Un padre no te carga para siempre… te sostiene cuando caes, te espera cuando dudas, y un día te suelta… porque te enseñó a volar solo. | Alquimia Visual |
 | [32](alquimia-32/) | Paper-cut Lightbox | Una madre es el primer hogar que conocemos. | Alquimia Visual |
 | [35](alquimia-35/) | Watercolor Brush | Los abuelos son raíces: no se ven, pero sostienen todo el árbol. | Alquimia Visual |
+| [37](alquimia-37/) | Chinese Ink Wash | Detrás de cada hijo que vuela alto, hay unos padres que sostuvieron el hilo. | Alquimia Visual |
 | [38](alquimia-38/) | Watercolor Brush | Los que amamos no se van del todo… la memoria los guarda jóvenes, riendo bajo el mismo árbol. Lo único que se apaga es el ruido; el amor se queda en silencio. | Alquimia Visual |
 | [43](alquimia-43/) | Watercolor Brush | Enero: «este año sí». Diciembre: «¿en qué momento se acabó?» | Alquimia Visual |
 

@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_37",
+  "GANCHO": "PARA PAPÁ Y MAMÁ",
+  "FRASE": "Detrás de cada hijo | que vuela alto, hay | unos padres que | sostuvieron el hilo.",
+  "PALABRA_CLAVE": "",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "la cometa sube porque alguien, abajo, no suelta el hilo",
+  "PROTAGONISTA": "objeto: una cometa de papel roja y su hilo",
+  "ESTILO": "Chinese Ink Wash (styles/ink-wash)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#1c1a1b", "halo": "#f4eee1", "papel": "#f2ecde", "tinta": "#242326", "rojo": "#b3261c"},
+  "tipografia": {"frase_px": 92, "gancho_px": 50, "firma_px": 48}
+}
