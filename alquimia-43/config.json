@@ -1,0 +1,19 @@
+{
+  "SALIDA": "alquimia_43",
+  "GANCHO": "EXPECTATIVA VS. REALIDAD",
+  "FRASE": "Enero: «este año sí». | Diciembre: | «¿en qué momento | se acabó?»",
+  "PALABRA_CLAVE": null,
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "un zorro con prisa en enero y congelado en diciembre, mientras el calendario se deshoja solo",
+  "PROTAGONISTA": "animal: Kitsu (pedido explícito; aquí es protagonista, excepción a §10)",
+  "KITSU": "Enero: tacha la lista, corre y planta un arbolito. Diciembre: quieto, con un buñuelo a medio camino, mira volar las hojas.",
+  "ESTILO": "Watercolor Brush (styles/watercolor)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -6},
+  "DURACION_S": 10,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"tinta": "#2b2033", "claro": "#fff1d8", "papel": "#f3eadb"},
+  "tipografia": {"frase_px": 108, "gancho_px": 46, "firma_px": 52}
+}

@@ -27,6 +27,7 @@ completo en código Python. Las reglas comunes a todos están en [ALQUIMIA.md](A
 | [30](alquimia-30/) | Scratchboard Long Take | Una casa no se mide en metros, sino en la luz que te espera al llegar. | Alquimia Visual |
 | [31](alquimia-31/) | Impasto Oil Painting | Un padre no te carga para siempre… te sostiene cuando caes, te espera cuando dudas, y un día te suelta… porque te enseñó a volar solo. | Alquimia Visual |
 | [38](alquimia-38/) | Watercolor Brush | Los que amamos no se van del todo… la memoria los guarda jóvenes, riendo bajo el mismo árbol. Lo único que se apaga es el ruido; el amor se queda en silencio. | Alquimia Visual |
+| [43](alquimia-43/) | Watercolor Brush | Enero: «este año sí». Diciembre: «¿en qué momento se acabó?» | Alquimia Visual |
 
 ## Qué hay en cada carpeta
 
