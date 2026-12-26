@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_36",
+  "GANCHO": "SOLO POR HOY",
+  "FRASE": "Juntos, | el camino | pesa menos.",
+  "PALABRA_CLAVE": "Juntos",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "una luciérnaga sola; llegan otras y entre todas encienden un camino por el bosque hasta un globo de papel",
+  "PROTAGONISTA": "animal: una luciérnaga y las que llegan",
+  "ESTILO": "Firefly Pointillism (styles/firefly-pointillism)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#ffe9bd", "acento": "#ffc257", "halo": "#040607"},
+  "tipografia": {"frase_px": 132, "gancho_px": 52, "firma_px": 52}
+}
