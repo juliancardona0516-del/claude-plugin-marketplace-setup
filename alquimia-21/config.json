@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_21",
+  "GANCHO": "ANTES DE LAS DOCE",
+  "FRASE": "Antes de pedirle | algo al año nuevo, | dale las gracias | al que se va.",
+  "PALABRA_CLAVE": "gracias",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "los faroles que alumbraron el año se sueltan uno a uno y suben hacia la luna",
+  "PROTAGONISTA": "lugar: un mirador vacío sobre el mar",
+  "ESTILO": "Ukiyo-e (styles/ukiyoe)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#f8ebcf", "acento": "#f3b45a", "halo": "#0f1f38"},
+  "tipografia": {"frase_px": 93, "gancho_px": 46, "firma_px": 42}
+}

@@ -16,6 +16,7 @@ completo en código Python. Las reglas comunes a todos están en [ALQUIMIA.md](A
 | [18](alquimia-18/) | Shadow Puppetry | El que lee mucho y anda mucho, ve mucho y sabe mucho. | Miguel de Cervantes |
 | [19](alquimia-19/) | One-line Drawing | Caminante, no hay camino, se hace camino al andar. | Antonio Machado |
 | [20](alquimia-20/) | Neon Tubes | Una vida sin examen no merece ser vivida. | atribuida a Sócrates |
+| [21](alquimia-21/) | Ukiyo-e | Antes de pedirle algo al año nuevo, dale las gracias al que se va. | Alquimia Visual |
 | [22](alquimia-22/) | Gilded Illumination | El hierro se oxida si no se usa; así también el ingenio se pierde sin ejercicio. | atribuida a Leonardo da Vinci |
 | [23](alquimia-23/) | Stained Glass | Una golondrina no hace verano, ni un solo día hace a alguien feliz. | Aristóteles |
 | [24](alquimia-24/) | Chalkboard | Más contento me causa poner riquezas en mi entendimiento que mi entendimiento en las riquezas. | Sor Juana Inés de la Cruz |
