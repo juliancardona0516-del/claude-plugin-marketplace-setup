@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_35",
+  "GANCHO": "COMO DECÍA MI ABUELO",
+  "FRASE": "Los abuelos son raíces: | no se ven, | pero sostienen | todo el árbol.",
+  "PALABRA_CLAVE": "raíces",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "la tierra se vuelve transparente y deja ver raíces más grandes que la copa",
+  "PROTAGONISTA": "naturaleza: un árbol antiguo y sus raíces",
+  "ESTILO": "Watercolor Brush (styles/watercolor)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#2b1f2e", "acento": "#521808", "halo": "#fbf3e4"},
+  "tipografia": {"frase_px": 94, "gancho_px": 50, "firma_px": 48}
+}
