@@ -35,6 +35,7 @@ completo en código Python. Las reglas comunes a todos están en [ALQUIMIA.md](A
 | [37](alquimia-37/) | Chinese Ink Wash | Detrás de cada hijo que vuela alto, hay unos padres que sostuvieron el hilo. | Alquimia Visual |
 | [38](alquimia-38/) | Watercolor Brush | Los que amamos no se van del todo… la memoria los guarda jóvenes, riendo bajo el mismo árbol. Lo único que se apaga es el ruido; el amor se queda en silencio. | Alquimia Visual |
 | [43](alquimia-43/) | Watercolor Brush | Enero: «este año sí». Diciembre: «¿en qué momento se acabó?» | Alquimia Visual |
+| [Respira 2027](alquimia-respira-2027/) | Watercolor Brush nocturno | Respiración guiada con Kitsu: antes de que acabe el año… respira. | Alquimia Visual |
 
 ## Qué hay en cada carpeta
 
@@ -55,4 +56,4 @@ LIB=/ruta/a/lemo-opuscar sh alquimia-30/build.sh
 ## Qué no está aquí
 
 - Los MP4 y WAV: los genera `build.sh`.
-- Las grabaciones de voz (`voz/`) que usan los Shorts 01, 02 y 03.
+- Las grabaciones de voz (`voz/`) que usan los Shorts 01, 02, 03 y Respira 2027.

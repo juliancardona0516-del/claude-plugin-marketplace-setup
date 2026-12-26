@@ -1,0 +1,9 @@
+Verificación ALQUIMIA.md — alquimia_respira_2027.mp4   (2026-12-26T17:01Z)
+
+✓ Vídeo: h264,1080,1920,yuv420p,30/1 · 1020 cuadros · 34.000000 s
+  Audio: aac,48000,2,34.000000
+✓ Loop (cuadro 0 vs cuadro 1019 del MP4): SSIM 1.000000 · PSNR inf dB
+  MD5 de los dos cuadros decodificados: idénticos (MD5=2d6d0c153311ca3cad49e4ad9b21293d)
+  Render (antes de codificar): {"cuadros": 1020, "md5_primero": "81fd59dc98439d0339f26be00f374e97", "md5_ultimo": "81fd59dc98439d0339f26be00f374e97", "identicos": true, "contraste_min": 9.47, "contraste_min_en": "«inhala calma» (cuadro 710)", "cuadros_con_texto_medidos": 791}
+✓ Sonoridad (mezcla con voz): -14.0 LUFS integrados · pico real -1.5 dBTP
+  Mezcla: { "voces": [ { "archivo": "voz_1.mp3", "inicio_s": 0, "fin_s": 3.67, "fin_fase_s": 4, "ajuste_db": 0.4 }, { "archivo": "voz_2.mp3", "inicio_s": 4, "fin_s": 8.0, "fin_fase_s": 9, "ajuste_db": -0.8 }, { "archivo": "voz_3.mp3", "inicio_s": 11, "fin_s": 14.18, "fin_fase_s": 17, "ajuste_db": 0.4 }, { "archivo": "voz_4.mp3", "inicio_s": 19, "fin_s": 22.11, "fin_fase_s": 24, "ajuste_db": -0.4 }, { "archivo": "voz_5.mp3", "inicio_s": 26, "fin_s": 28.61, "fin_fase_s": 32, "ajuste_db": 0.0 } ], "voz_sobre_efectos_db": { "minimo": 6.5, "mediana": 18.2 }, "union": { "salto_muestra": 0.00145, "paso_normal": 0.01794, "nivel_final_db": -38.4, "nivel_inicio_db": -39.2 }, "respiracion_sobre_ambiente_db": { "inhala_4s": 6.8, "exhala_11s": 12.1, "inhala_19s": 9.0, "exhala_26s": 12.8 }, "musica": "no", "lufs": -14.0, "pico_dbtp": -1.4, "duracion_s": 34.0}

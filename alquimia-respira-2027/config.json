@@ -1,0 +1,24 @@
+{
+  "SALIDA": "alquimia_respira_2027",
+  "FASES": [
+    {"ini": 0,  "fin": 4,  "tipo": "reposo", "rotulo": null, "texto": "Antes de que | acabe el año… | respira", "clave": "respira", "firma": true, "voz": "voz_1.mp3"},
+    {"ini": 4,  "fin": 9,  "tipo": "inhala", "rotulo": "INHALA", "texto": "lo que quieres | para 2027", "clave": "2027", "voz": "voz_2.mp3"},
+    {"ini": 9,  "fin": 11, "tipo": "sosten", "rotulo": null, "texto": "Sostén…"},
+    {"ini": 11, "fin": 17, "tipo": "exhala", "rotulo": "EXHALA", "texto": "lo que ya no | te llevas", "clave": null, "voz": "voz_3.mp3"},
+    {"ini": 17, "fin": 19, "tipo": "vacio",  "rotulo": null, "texto": null},
+    {"ini": 19, "fin": 24, "tipo": "inhala", "rotulo": "INHALA", "texto": "una vez más… | inhala calma", "clave": "calma", "voz": "voz_4.mp3"},
+    {"ini": 24, "fin": 26, "tipo": "sosten", "rotulo": null, "texto": "Sostén…"},
+    {"ini": 26, "fin": 32, "tipo": "exhala", "rotulo": "EXHALA", "texto": "y déjalo ir", "clave": null, "voz": "voz_5.mp3"},
+    {"ini": 32, "fin": 34, "tipo": "vacio",  "rotulo": null, "texto": null}
+  ],
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "respirar junto a un farol en la cima: la llama crece al inhalar y al exhalar suelta farolitos que se vuelven estrellas",
+  "PROTAGONISTA": "animal: Kitsu (pedido explícito; aquí es protagonista, excepción a §10)",
+  "KITSU": "sentado en la cima junto al farol; mira el cielo, cierra los ojos al inhalar y sigue con la mirada lo que suelta",
+  "ESTILO": "Watercolor Brush nocturno (styles/watercolor)",
+  "audio": {"carpeta": "../voz/respira_2027", "ambiente": "efecto_ambiente.mp3", "inhala": "efecto_inhala.mp3", "exhala": "efecto_exhala.mp3",
+            "ambiente_bajo_voz_db": 22, "respiracion_bajo_voz_db": 10, "atenuacion_con_voz_db": {"inhala": 3, "exhala": 10}, "musica": "ninguna"},
+  "DURACION_S": 34, "FPS": 30, "ANCHO": 1080, "ALTO": 1920, "LUFS": -14,
+  "colores": {"claro": "#fff3dc", "acento": "#ffcf6e", "papel": "#f3eadb"},
+  "tipografia": {"frase_px": 122, "rotulo_px": 72, "firma_px": 64, "sosten_px": 140}
+}
