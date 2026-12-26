@@ -1,0 +1,18 @@
+{
+  "SALIDA": "alquimia_32",
+  "GANCHO": "PARA MAMÁ",
+  "FRASE": "Una madre es | el primer hogar | que conocemos.",
+  "PALABRA_CLAVE": "hogar",
+  "AUTOR": "— Alquimia Visual",
+  "METAFORA": "un ave madre cubre con sus alas a tres polluelos mientras llueve papel; sale la luna y asoman",
+  "PROTAGONISTA": "animal: ave madre en su nido",
+  "ESTILO": "Paper-cut Lightbox (styles/paper-lantern)",
+  "audio": {"voz": null, "musica": "ninguna (la añade el autor)", "efectos": true, "efectos_pico_dbtp": -7},
+  "DURACION_S": 12,
+  "FPS": 30,
+  "ANCHO": 1080,
+  "ALTO": 1920,
+  "LUFS": -14,
+  "colores": {"texto": "#fbeed3", "acento": "#ffc56e", "halo": "#060b1c"},
+  "tipografia": {"frase_px": 124, "gancho_px": 52, "firma_px": 52}
+}

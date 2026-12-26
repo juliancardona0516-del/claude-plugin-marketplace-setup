@@ -19,3 +19,6 @@ node_modules/
 .env.*
 *.pem
 *.key
+
+# Large font (fonts.sh downloads it)
+alquimia-21/fonts/*.ttf
